@@ -7,7 +7,7 @@ const PeerFeedback = () => {
 
   return (
     <div className="peer-container">
-     
+      {/* Header */}
       <div className="peer-header">
         <button className="back-btn" onClick={() => navigate("/home")}>←</button>
         <h2 className="peer-title">Peer Feedback</h2>
@@ -16,29 +16,80 @@ const PeerFeedback = () => {
 
       <hr className="divider" />
 
-      
+      {/* Feedback Section */}
       <div className="peer-section">
-        <h3 className="peer-subtitle">📂 Pending Review (2)</h3>
+        <h3 className="peer-subtitle">📩 All Feedback</h3>
+
+        {/* Feedback 1 */}
         <div className="feedback-card">
-          <p className="feedback-title">Zoe’s Essay</p>
-          <p className="feedback-text">“Compare plant/mammalian cells in space”</p>
-          <div className="feedback-actions">
-            <span>Rate ⭐⭐⭐⭐⭐</span>
-            <span>Add comments…</span>
+          <p className="feedback-title">Mission: Space Chemistry Lab</p>
+          <p className="feedback-author">Jordan Smith</p>
+          <p className="feedback-text">
+            “Great hypothesis! Try adding more data in your analysis for stronger results.”
+          </p>
+
+          <div className="feedback-bottom">
+            <div className="feedback-rating">⭐⭐⭐⭐☆</div>
+            <div className="feedback-date">Nov 4, 2025</div>
+          </div>
+
+          <div className="feedback-helpful">
+            <span className="feedback-helpful-text">Was this review helpful?</span>
+            <div className="feedback-helpful-options">
+              <button>Yes</button>
+              <button>No</button>
+            </div>
           </div>
         </div>
-        <button className="see-more">See more →</button>
-      </div>
 
-     
-      <div className="peer-section">
-        <h3 className="peer-subtitle">📩 Receive Feedback</h3>
+        {/* Feedback 2 */}
         <div className="feedback-card">
-          <p className="feedback-title">Mission : Space Chemistry Lab</p>
-          <p className="feedback-text">“Great hypothesis! Try adding more ….” - Jordan</p>
-          <div className="feedback-rating">⭐⭐⭐⭐⭐</div>
+          <p className="feedback-title">Zoe’s Essay</p>
+          <p className="feedback-author">Lucas Fernandez</p>
+          <p className="feedback-text">
+            “Nice comparison of plant and animal cells! You could expand the part about
+            cellular adaptation in microgravity.”
+          </p>
+
+          <div className="feedback-bottom">
+            <div className="feedback-rating">⭐⭐⭐☆☆</div>
+            <div className="feedback-date">Nov 2, 2025</div>
+          </div>
+
+          <div className="feedback-helpful">
+            <span className="feedback-helpful-text">Was this review helpful?</span>
+            <div className="feedback-helpful-options">
+              <button>Yes</button>
+              <button>No</button>
+            </div>
+          </div>
         </div>
-        <button className="see-more">View All Feedback →</button>
+
+        {/* Feedback 3 */}
+        <div className="feedback-card">
+          <p className="feedback-title">Science Exploration Report</p>
+          <p className="feedback-author">Mia Johnson</p>
+          <p className="feedback-text">
+            “Excellent teamwork and clear data visualization! Try summarizing key results
+            in your conclusion.”
+          </p>
+
+          <div className="feedback-bottom">
+            <div className="feedback-rating">⭐⭐⭐⭐⭐</div>
+            <div className="feedback-date">Nov 1, 2025</div>
+          </div>
+
+          <div className="feedback-helpful">
+            <span className="feedback-helpful-text">Was this review helpful?</span>
+            <div className="feedback-helpful-options">
+              <button>Yes</button>
+              <button>No</button>
+            </div>
+          </div>
+        </div>
+
+        {/* See All Label/Button */}
+        <button className="see-all-btn">See All →</button>
       </div>
     </div>
   );
